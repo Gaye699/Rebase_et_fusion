@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rebase et Fusion - Version 3</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style-v3.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Rebase et fusion</h1>
+        <p>Le rebase et la fusion sont deux méthodes utilisées pour intégrer des modifications d'une branche Git dans une autre. Chacune a ses avantages et ses inconvénients, et le choix entre les deux dépend souvent du flux de travail préféré de l'équipe de développement.</p>
+
+        <div class="card">
+            <h2>Rebase</h2>
+            <p>Le rebase permet de déplacer ou de combiner une séquence de commits vers un nouvel emplacement dans l'historique des commits. Lorsqu'on effectue un rebase, les commits de la branche source sont "rejoués" sur la branche cible, ce qui crée un historique linéaire.</p>
+            <button onclick="alert('Le rebase réécrit l\'historique des commits pour créer une ligne droite.');">En savoir plus sur le rebase</button>
+            <div class="advantages">
+                <h3>Avantages du rebase :</h3>
+                <ul>
+                    <li>Historique plus propre et linéaire</li>
+                    <li>Facilite la lecture de l'historique des commits</li>
+                </ul>
+            </div>
+            <div class="disadvantages">
+                <h3>Inconvénients du rebase :</h3>
+                <ul>
+                    <li>Peut réécrire l'historique, ce qui peut poser des problèmes si la branche a déjà été partagée</li>
+                    <li>Peut être plus complexe à gérer en cas de conflits</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Fusion (Merge)</h2>
+            <p>La fusion combine les modifications de deux branches en créant un nouveau commit de fusion. Cela préserve l'historique des deux branches, montrant clairement où les branches ont divergé et où elles ont été fusionnées.</p>
+            <div class="advantages">
+                <h3>Avantages de la fusion :</h3>
+                <ul>
+                    <li>Préserve l'historique complet des branches</li>
+                    <li>Plus simple à utiliser, surtout pour les débutants</li>
+                </ul>
+            </div>
+            <div class="disadvantages">
+                <h3>Inconvénients de la fusion :</h3>
+                <ul>
+                    <li>Peut créer un historique plus complexe avec des commits de fusion</li>
+                    <li>Peut rendre l'historique plus difficile à lire</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
