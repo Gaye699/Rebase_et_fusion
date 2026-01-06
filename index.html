@@ -11,6 +11,33 @@
 
     <h2>Rebase</h2>
     <p>Le rebase permet de déplacer ou de combiner une séquence de commits vers un nouvel emplacement dans l'historique des commits. Lorsqu'on effectue un rebase, les commits de la branche source sont "rejoués" sur la branche cible, ce qui crée un historique linéaire.</p>
-    
+    <form>
+        <label for="rebase">Avantages du rebase :</label>
+        <ul>
+            <li>Historique plus propre et linéaire</li>
+            <li>Facilite la lecture de l'historique des commits</li>
+        </ul>
+
+        <label for="rebase-disadvantages">Inconvénients du rebase :</label>
+        <ul>
+            <li>Peut réécrire l'historique, ce qui peut poser des problèmes si la branche a déjà été partagée</li>
+            <li>Peut être plus complexe à gérer en cas de conflits</li>
+        </ul>
+
+        <h2>Fusion (Merge)</h2>
+        <p>La fusion combine les modifications de deux branches en créant un nouveau commit de fusion. Cela préserve l'historique des deux branches, montrant clairement où les branches ont divergé et où elles ont été fusionnées.</p>
+
+        <label for="merge">Avantages de la fusion :</label>
+        <ul>
+            <li>Préserve l'historique complet des branches</li>
+            <li>Plus simple à utiliser, surtout pour les débutants</li>
+        </ul>
+
+        <label for="merge-disadvantages">Inconvénients de la fusion :</label>
+        <ul>
+            <li>Peut créer un historique plus complexe avec des commits de fusion</li>
+            <li>Peut rendre l'historique plus difficile à lire</li>
+        </ul>
+    </form>
 </body>
 </html>
